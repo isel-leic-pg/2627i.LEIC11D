@@ -15,7 +15,7 @@ fun main() {
             hero = hero.startMove(ke)
             cv.drawArena(hero)
         }
-        cv.onTimeProgress(500) {
+        cv.onTimeProgress(100) {
             if (hero.isWalk()) {
                 hero = hero.nextAnim()
                 cv.drawArena(hero)
@@ -26,8 +26,8 @@ fun main() {
 }
 
 fun Canvas.drawArena(h: Hero) {
-    println(h)
+    //println(h)
     erase()
     drawGrid()
-    drawActor(h.actor)
+    drawHero(h)
 }
